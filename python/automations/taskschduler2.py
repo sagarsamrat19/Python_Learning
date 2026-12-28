@@ -12,6 +12,5 @@ def main():
     print("Inside task schduler:", datetime.datetime.now())
     Display()
 
-
 if __name__ =="__main__":
     main()

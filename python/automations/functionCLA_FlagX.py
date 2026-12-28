@@ -13,12 +13,12 @@ def main():
       print("Use --u for getting usage of automation script")
       return
 
-   if(len(sys.argv[1]) == 2):
-      if(sys.argv[1] == "--h" or "--H" or "--help"):
+   if(len(sys.argv) == 2):
+      if(sys.argv[1] == "--h" or sys.argv[1] == "--H" or sys.argv[1] =="--help"):
            print("For division enter 2 number sepreated by space")
            print(f"Exmple : python {sys.argv[0]} 21 7")
            return
-      elif (sys.argv[1] == "--u" or "--U" or "--usage"):
+      elif (sys.argv[1] == "--u" or sys.argv[1] == "--U" or sys.argv[1] == "--usage"):
          print(f"Exmple : python {sys.argv[0]} 21 7")
          return
       
@@ -30,7 +30,7 @@ def main():
           return
 
    print("-" * 41)
-   print("----Marvellous automation system----")
+   print("------Marvellous automation system ------")
    print("-" * 41)
 
    No1 = int(sys.argv[1])
@@ -41,7 +41,7 @@ def main():
    print("Division is :",Ans)
 
    print("-" * 41)
-   print("------------ Thank You ------------")
+   print("--------------- Thank You ---------------")
    print("-" * 41)
 
 if __name__ == "__main__":
